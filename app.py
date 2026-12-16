@@ -15,6 +15,7 @@ def tim_thiet_bi(ma_tb):
 
 
 def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
+        """Muon thiet bi: tra ve True neu thanh cong, False neu khong ton tai hoac dang duoc muon."""
     tb = tim_thiet_bi(ma_tb)
     if tb is None or tb["nguoi_muon"] is not None:
         return False
